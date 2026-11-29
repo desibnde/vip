@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join Now</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1183499820926798');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1183499820926798&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      padding: 24px;
+      background: #0f1720;
+      color: #f2f5f8;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      text-align: center;
+    }
+
+    .logo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2a3948;
+    }
+
+    .join-btn {
+      display: inline-block;
+      padding: 16px 48px;
+      background: #1fa56b;
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: background .2s, transform .1s;
+    }
+    .join-btn:hover { background: #188a58; }
+    .join-btn:active { transform: scale(.97); }
+    .join-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+    .timer {
+      font-size: 1rem;
+      color: #9fb0c0;
+    }
+    .timer strong {
+      color: #f2f5f8;
+      font-size: 1.4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Apna logo yahan lagao: logo.png file isi folder me rakho -->
+  <img class="logo" src="logo.png" alt="Logo">
+
+  <a class="join-btn" id="joinBtn" href="https://t.me/puranepappi80">Join Now</a>
+
+  <p class="timer">Redirecting in <strong id="count">9</strong> sec</p>
+
+  <script>
+    const LINK = "https://t.me/puranepappi80"; // button wala hi link
+    let seconds = 9;
+    const countEl = document.getElementById("count");
+
+    const tick = setInterval(() => {
+      seconds--;
+      countEl.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(tick);
+        window.location.href = LINK;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
